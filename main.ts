@@ -1273,8 +1273,8 @@ const RESCUE19_SLICES = makeRescue19Slices();
 const DEEP_SLICES = makeDeepSlices();
 
 function solveAll(inputDir: string, outputDir: string) {
-  const PASS1_BUDGET = 2000000;
-  const PASS2_TOTAL = 115000000;
+  const PASS1_BUDGET = 2500000;
+  const PASS2_TOTAL = 165000000;
 
   initAllTables();
 

